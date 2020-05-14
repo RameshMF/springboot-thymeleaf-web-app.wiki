@@ -86,6 +86,7 @@ public class EmployeeController {
     }
 }
 ```
+# Front-end changes
 ## index.html
 Create index.html thymeleaf template under "resources/templates" folder and add following content to it:
 ```html
