@@ -1,6 +1,6 @@
 In this PART 3, we will implement end-to-end to "Add Employee Feature" in our Employee Management System project.
 
-# Back-end changes
+
 First, we will complete the back-end changes.
 
 ## EmployeeService.java
@@ -142,7 +142,7 @@ Create new new_employee.html file under "resources/templates" folder and add fol
 
 </html>
 ```
-## ## EmployeeController changes
+## EmployeeController changes
 Add below method handler to EmployeeController class:
 ```java
 	@PostMapping("/saveEmployee")
